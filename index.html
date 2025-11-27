@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BareCast5 — Simple Weather</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <main class="main-card">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-content">
+          <span class="header-icon">◐</span>
+          <h1 class="app-title">BareCast</h1>
+        </div>
+        <p class="tagline">Simple weather, no clutter</p>
+      </header>
+
+      <!-- Location Controls -->
+      <section class="location-section">
+        <p class="current-location" id="locationDisplay">—</p>
+        
+        <div class="location-controls">
+          <button class="btn btn-primary" id="geoBtn">
+            <span class="btn-icon">◎</span>
+            Use my location
+          </button>
+        </div>
+
+        <div class="search-row">
+          <input 
+            type="text" 
+            class="search-input" 
+            id="cityInput" 
+            placeholder="Enter city (e.g. Richmond, VA)"
+          >
+          <button class="btn btn-secondary" id="searchBtn">Search</button>
+        </div>
+
+        <p class="error-message" id="errorMsg"></p>
+      </section>
+
+      <!-- Loading Indicator -->
+      <div class="loading" id="loadingIndicator">
+        <div class="loading-spinner"></div>
+        <span>Loading weather data…</span>
+      </div>
+
+      <!-- Weather Content (hidden until data loads) -->
+      <div class="weather-content" id="weatherContent">
+        
+        <!-- Current Conditions -->
+        <section class="current-card" id="currentCard">
+          <div class="current-main">
+            <span class="weather-icon" id="currentIcon">☀</span>
+            <div class="temp-block">
+              <span class="current-temp" id="currentTemp">--°</span>
+              <span class="feels-like" id="feelsLike">Feels like --°</span>
+            </div>
+          </div>
+          <p class="condition-text" id="conditionText">—</p>
+          <div class="current-details">
+            <div class="detail-item">
+              <span class="detail-label">Wind</span>
+              <span class="detail-value" id="windSpeed">-- km/h</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Humidity</span>
+              <span class="detail-value" id="humidity">--%</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Precip</span>
+              <span class="detail-value" id="precipitation">-- mm</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tabs -->
+        <nav class="tabs">
+          <button class="tab active" data-tab="now">Now</button>
+          <button class="tab" data-tab="hourly">Next 12 hours</button>
+          <button class="tab" data-tab="daily">Next 7 days</button>
+        </nav>
+
+        <!-- Tab Panels -->
+        <div class="tab-panels">
+          <!-- Now Panel -->
+          <section class="tab-panel active" id="panel-now">
+            <div class="now-summary">
+              <p id="nowSummary">Current conditions displayed above.</p>
+            </div>
+          </section>
+
+          <!-- Hourly Panel -->
+          <section class="tab-panel" id="panel-hourly">
+            <div class="hourly-scroll" id="hourlyList">
+              <!-- Hourly items populated by JS -->
+            </div>
+          </section>
+
+          <!-- Daily Panel -->
+          <section class="tab-panel" id="panel-daily">
+            <div class="daily-list" id="dailyList">
+              <!-- Daily items populated by JS -->
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>Data from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
