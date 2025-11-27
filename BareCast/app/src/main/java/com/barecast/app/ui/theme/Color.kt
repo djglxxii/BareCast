@@ -1,0 +1,96 @@
+package com.barecast.app.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Primary brand colors
+val SkyBlue = Color(0xFF4DA6FF)
+val DeepBlue = Color(0xFF1565C0)
+val SoftBlue = Color(0xFF90CAF9)
+val LightSkyBlue = Color(0xFFBBDEFB)
+
+// Weather-based colors
+val ClearDayStart = Color(0xFF4DA6FF)
+val ClearDayEnd = Color(0xFF87CEEB)
+val ClearNightStart = Color(0xFF1A237E)
+val ClearNightEnd = Color(0xFF3949AB)
+
+val CloudyStart = Color(0xFF78909C)
+val CloudyEnd = Color(0xFFB0BEC5)
+
+val RainyStart = Color(0xFF455A64)
+val RainyEnd = Color(0xFF78909C)
+
+val SnowyStart = Color(0xFFE3F2FD)
+val SnowyEnd = Color(0xFFFFFFFF)
+
+val ThunderstormStart = Color(0xFF37474F)
+val ThunderstormEnd = Color(0xFF546E7A)
+
+val FoggyStart = Color(0xFFB0BEC5)
+val FoggyEnd = Color(0xFFECEFF1)
+
+// Light theme colors
+val LightPrimary = Color(0xFF1565C0)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFD4E3FF)
+val LightOnPrimaryContainer = Color(0xFF001C3A)
+val LightSecondary = Color(0xFF545F71)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFD8E3F8)
+val LightOnSecondaryContainer = Color(0xFF111C2B)
+val LightTertiary = Color(0xFF6D5677)
+val LightOnTertiary = Color(0xFFFFFFFF)
+val LightTertiaryContainer = Color(0xFFF6D9FF)
+val LightOnTertiaryContainer = Color(0xFF271430)
+val LightError = Color(0xFFBA1A1A)
+val LightOnError = Color(0xFFFFFFFF)
+val LightErrorContainer = Color(0xFFFFDAD6)
+val LightOnErrorContainer = Color(0xFF410002)
+val LightBackground = Color(0xFFFDFBFF)
+val LightOnBackground = Color(0xFF1A1C1E)
+val LightSurface = Color(0xFFFDFBFF)
+val LightOnSurface = Color(0xFF1A1C1E)
+val LightSurfaceVariant = Color(0xFFE0E2EC)
+val LightOnSurfaceVariant = Color(0xFF44474E)
+val LightOutline = Color(0xFF74777F)
+val LightOutlineVariant = Color(0xFFC4C6D0)
+val LightInverseSurface = Color(0xFF2F3033)
+val LightInverseOnSurface = Color(0xFFF1F0F4)
+val LightInversePrimary = Color(0xFFA5C8FF)
+
+// Dark theme colors
+val DarkPrimary = Color(0xFFA5C8FF)
+val DarkOnPrimary = Color(0xFF00315E)
+val DarkPrimaryContainer = Color(0xFF004884)
+val DarkOnPrimaryContainer = Color(0xFFD4E3FF)
+val DarkSecondary = Color(0xFFBCC7DC)
+val DarkOnSecondary = Color(0xFF263141)
+val DarkSecondaryContainer = Color(0xFF3D4758)
+val DarkOnSecondaryContainer = Color(0xFFD8E3F8)
+val DarkTertiary = Color(0xFFD9BDE3)
+val DarkOnTertiary = Color(0xFF3D2846)
+val DarkTertiaryContainer = Color(0xFF553F5E)
+val DarkOnTertiaryContainer = Color(0xFFF6D9FF)
+val DarkError = Color(0xFFFFB4AB)
+val DarkOnError = Color(0xFF690005)
+val DarkErrorContainer = Color(0xFF93000A)
+val DarkOnErrorContainer = Color(0xFFFFDAD6)
+val DarkBackground = Color(0xFF1A1C1E)
+val DarkOnBackground = Color(0xFFE3E2E6)
+val DarkSurface = Color(0xFF1A1C1E)
+val DarkOnSurface = Color(0xFFE3E2E6)
+val DarkSurfaceVariant = Color(0xFF44474E)
+val DarkOnSurfaceVariant = Color(0xFFC4C6D0)
+val DarkOutline = Color(0xFF8E9099)
+val DarkOutlineVariant = Color(0xFF44474E)
+val DarkInverseSurface = Color(0xFFE3E2E6)
+val DarkInverseOnSurface = Color(0xFF1A1C1E)
+val DarkInversePrimary = Color(0xFF1565C0)
+
+// Temperature gradient colors
+val HotColor = Color(0xFFFF5722)
+val WarmColor = Color(0xFFFFA726)
+val MildColor = Color(0xFFFFEB3B)
+val CoolColor = Color(0xFF4FC3F7)
+val ColdColor = Color(0xFF42A5F5)
+val FreezingColor = Color(0xFF90CAF9)
